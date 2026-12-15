@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Emre <br/><a href="https://github.com/DEIN-USERNAME">Business Informatics Graduate & Developer</a>
 
-<!--
-**emre-kalayci/emre-kalayci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🐍 Python Projects
 
-Here are some ideas to get you started:
+- **Django, SQL**
+  - [Web-Based Ticket System](https://github.com/DEIN-USERNAME/ticket-system)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Web Development Projects
+
+- **JavaScript, HTML, CSS, Node.js**
+  - [Game of Life](https://github.com/DEIN-USERNAME/game-of-life)
+
+## 💬 About Me
+
+- I hold a B.Sc. in Business Informatics (Wirtschaftsinformatik) and study at <a href="(https://www.fom.de/)">FOM-Hochschule Essen</a>
+- I am currently focusing on backend/full-stack development, DevOps, and Java / Spring Boot
+- I like coding, working out at the gym, cooking, and troubleshooting tech
+- I speak German, English, and Turkish
