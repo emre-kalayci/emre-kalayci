@@ -3,7 +3,7 @@
 ## 🐍 Python Projects
 
 - **Django, SQL**
-  - [Web-Based Ticket System](https://github.com/emre-kalayci/ticket-system)
+  - [Web-Based Ticket System](https://github.com/emre-kalayci/Django-Ticketsystem)
 
 ## 💻 Web Development Projects
 
