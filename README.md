@@ -3,12 +3,12 @@
 ## 🐍 Python Projects
 
 - **Django, SQL**
-  - [Web-Based Ticket System](https://github.com/DEIN-USERNAME/ticket-system)
+  - [Web-Based Ticket System](https://github.com/emre-kalayci/ticket-system)
 
 ## 💻 Web Development Projects
 
 - **JavaScript, HTML, CSS, Node.js**
-  - [Game of Life](https://github.com/DEIN-USERNAME/game-of-life)
+  - [Game of Life](https://github.com/emre-kalayci/game-of-life)
 
 ## 💬 About Me
 
